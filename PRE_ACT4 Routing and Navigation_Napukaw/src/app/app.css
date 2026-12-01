@@ -1,0 +1,74 @@
+/* App is only the shell now: a navigation bar plus the router outlet. */
+:host {
+  display: block;
+}
+
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 12px 32px;
+  background: rgba(8, 14, 38, 0.82);
+  border-bottom: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  color: var(--lantern-soft);
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  text-shadow: 0 0 18px rgba(246, 185, 91, 0.45);
+}
+
+.topnav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topnav ul a {
+  display: block;
+  padding: 5px 13px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.topnav ul a:hover {
+  background: rgba(246, 185, 91, 0.12);
+  color: var(--lantern-soft);
+}
+
+/* Added by routerLinkActive when the link matches the current URL:
+   the current page glows like a lantern. */
+.topnav ul a.active {
+  background: rgba(246, 185, 91, 0.22);
+  border-color: var(--lantern);
+  color: var(--lantern-soft);
+  font-weight: bold;
+  box-shadow: 0 0 12px rgba(246, 185, 91, 0.4);
+}
+
+.brand:focus-visible,
+.topnav ul a:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .topnav {
+    padding: 12px 18px;
+  }
+}

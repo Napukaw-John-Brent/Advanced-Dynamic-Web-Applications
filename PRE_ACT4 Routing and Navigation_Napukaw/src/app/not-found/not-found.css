@@ -1,0 +1,37 @@
+.not-found {
+  text-align: center;
+}
+
+.code {
+  margin: 0;
+  color: var(--lantern);
+  font-size: 5rem;
+  font-weight: bold;
+  line-height: 1;
+  text-shadow: 0 0 28px rgba(246, 185, 91, 0.55);
+}
+
+h1 {
+  margin-top: 8px;
+  color: var(--lantern-soft);
+}
+
+a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: var(--ember);
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 0 0 1px rgba(255, 226, 176, 0.25), 0 4px 14px rgba(214, 64, 47, 0.35);
+}
+
+a:hover {
+  background: var(--ember-dark);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 2px;
+}

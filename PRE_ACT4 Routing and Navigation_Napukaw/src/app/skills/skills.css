@@ -1,0 +1,44 @@
+ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: var(--panel);
+  color: var(--ink);
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.skill:hover {
+  border-color: var(--lantern);
+  background: rgba(246, 185, 91, 0.14);
+}
+
+.skill:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 2px;
+}
+
+/* The currently picked skill glows like a lantern. */
+.skill.selected {
+  border-color: var(--lantern);
+  background: rgba(246, 185, 91, 0.24);
+  color: var(--lantern-soft);
+  box-shadow: 0 0 14px rgba(246, 185, 91, 0.45);
+}
+
+@media (max-width: 600px) {
+  ul {
+    grid-template-columns: 1fr;
+  }
+}

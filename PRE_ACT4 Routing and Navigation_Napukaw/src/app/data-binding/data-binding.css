@@ -1,0 +1,107 @@
+h1 {
+  margin-bottom: 0;
+  color: var(--lantern-soft);
+  text-shadow: 0 0 22px rgba(246, 185, 91, 0.45);
+}
+
+.lead {
+  color: var(--ink-muted);
+}
+
+.demo {
+  padding: 4px 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.demo code {
+  color: var(--lantern);
+  text-transform: none;
+}
+
+.hint {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 16px;
+  background: var(--ember);
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 226, 176, 0.25), 0 4px 14px rgba(214, 64, 47, 0.35);
+  transition: background 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--ember-dark);
+}
+
+button:disabled {
+  background: rgba(180, 189, 216, 0.2);
+  color: var(--ink-muted);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 2px;
+}
+
+progress {
+  width: 100%;
+  height: 18px;
+  accent-color: var(--lantern);
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(8, 14, 38, 0.65);
+  color: var(--ink);
+  font: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8b95b5;
+}
+
+.preview {
+  margin-top: 16px;
+  padding: 4px 16px;
+  border-left: 4px solid var(--lantern);
+  border-radius: 0 8px 8px 0;
+  background: rgba(246, 185, 91, 0.08);
+}
+
+.preview-label {
+  margin-bottom: 0;
+  color: var(--lantern);
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}

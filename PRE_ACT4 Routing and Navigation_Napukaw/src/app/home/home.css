@@ -1,0 +1,6 @@
+.interaction p {
+  padding: 12px 16px;
+  border-left: 4px solid var(--lantern);
+  border-radius: 0 8px 8px 0;
+  background: var(--panel);
+}

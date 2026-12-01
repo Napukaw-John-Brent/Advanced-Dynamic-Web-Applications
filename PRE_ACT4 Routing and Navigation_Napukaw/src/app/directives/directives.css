@@ -1,0 +1,117 @@
+h1 {
+  margin-bottom: 0;
+  color: var(--lantern-soft);
+  text-shadow: 0 0 22px rgba(246, 185, 91, 0.45);
+}
+
+.lead {
+  color: var(--ink-muted);
+}
+
+.demo {
+  padding: 4px 20px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.demo code {
+  color: var(--lantern);
+  text-transform: none;
+}
+
+.hint {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 16px;
+  background: var(--ember);
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255, 226, 176, 0.25), 0 4px 14px rgba(214, 64, 47, 0.35);
+  transition: background 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--ember-dark);
+}
+
+button:disabled {
+  background: rgba(180, 189, 216, 0.2);
+  color: var(--ink-muted);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 2px;
+}
+
+select {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(8, 14, 38, 0.65);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Open dropdown list stays readable on the dark theme. */
+option {
+  background: #0a1230;
+  color: var(--ink);
+}
+
+.ok {
+  color: #8fe3ac;
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+.tag {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border: 1px solid rgba(246, 185, 91, 0.45);
+  border-radius: 20px;
+  background: rgba(246, 185, 91, 0.16);
+  color: var(--lantern-soft);
+  font-size: 0.8rem;
+}
+
+.levels {
+  padding-left: 20px;
+}
+
+.level {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.beginner {
+  background: rgba(246, 185, 91, 0.16);
+  color: #ffd58a;
+}
+
+.intermediate {
+  background: rgba(110, 170, 255, 0.16);
+  color: #a9cdfd;
+}
+
+.advanced {
+  background: rgba(110, 220, 150, 0.16);
+  color: #9be7b6;
+}

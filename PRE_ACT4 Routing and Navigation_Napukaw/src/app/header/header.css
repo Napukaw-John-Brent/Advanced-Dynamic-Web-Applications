@@ -1,0 +1,37 @@
+.intro {
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 22px;
+  margin-bottom: 28px;
+}
+
+.intro h1 {
+  margin-bottom: 4px;
+  color: var(--lantern-soft);
+  font-size: 2.2rem;
+  text-shadow: 0 0 22px rgba(246, 185, 91, 0.45);
+}
+
+.intro p {
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.intro a {
+  color: var(--lantern);
+}
+
+.intro a:hover {
+  color: var(--lantern-soft);
+}
+
+.intro a:focus-visible {
+  outline: 2px solid var(--lantern);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .intro h1 {
+    font-size: 1.7rem;
+  }
+}
